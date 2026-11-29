@@ -1,24 +1,24 @@
 {
-  "timestamp": "2026-11-28T22:41:17.712212",
+  "timestamp": "2026-11-29T03:33:18.210080",
   "channels": [
     {
       "url": "https://t.me/s/vpnfail_v2ray",
       "enabled": true,
       "metrics": {
-        "total_configs": 19,
-        "valid_configs": 15,
-        "unique_configs": 15,
-        "avg_response_time": 0.45,
+        "total_configs": 20,
+        "valid_configs": 13,
+        "unique_configs": 13,
+        "avg_response_time": 0.47,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 94.06,
-        "last_success": "2026-11-28T22:41:17.711620",
+        "overall_score": 90.54,
+        "last_success": "2026-11-29T03:33:18.209257",
         "protocol_counts": {
           "wireguard://": 0,
           "hysteria2://": 0,
-          "vless://": 9,
+          "vless://": 8,
           "vmess://": 3,
-          "ss://": 3,
+          "ss://": 2,
           "trojan://": 0,
           "tuic://": 0
         }
