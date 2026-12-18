@@ -4,31 +4,33 @@
 //support-url: https://t.me/BXAMbot
 //profile-web-page-url: https://github.com/4n0nymou3
 
-vless://18cf8db1-9f86-43f7-baa0-382efb7f2dfa@38.107.232.36:80?security=none&type=ws&path=/vless/&packetEncoding=xudp&encryption=none#filembad-152  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
+vless://0315ec31-b79d-4142-8e9b-d31471152e56@167.82.66.30:443?vcn=farnqazoren.global.ssl.fastly.net&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&alpn=h2&fp=ios&type=xhttp&sni=cdn.akamai.steamstatic.com&mode=auto&path=%2F&security=tls&encryption=mlkem768x25519plus.native.0rtt.wgavq2FNcyn5A7OPnx9OhJLg2Eh_F8FB_ulI1dpR_Xw&insecure=0&host=farnqazoren.global.ssl.fastly.net&allowInsecure=0#canfingV2rayNG-138  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
 
-vless://2efe2063-3b5c-4d38-a9cb-4ecf3f7e0dfc@login.arakphone.ir:58011?security=reality&encryption=mlkem768x25519plus.native.0rtt.ZOnJnBRcG8QGKSmqNeqt1e0y53eGjh8VqsC1c57FDU4&pbk=9vk1BvnZqHWrUlnzhW1YaVMXc1XJDnLYxvcyokwOUWU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aparat.com&sid=be5d601ac81c8bfa#canfingV2rayNG-181  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
+vless://060f8355-652d-400f-953d-b7d41abdc9fc@168.113.128.68:20107?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=giantbarrel.net&fp=firefox&alpn=h2,http/1.1#filembad-161  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
 
-vless://9e42c913-9d18-46ba-8017-93bcd6fce6c2@leviko-de4263.shopingggg.ir:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU&security=reality&sid=10e6b484e4ec&sni=www.github.com&type=tcp#canfingV2rayNG-319  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
+vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@ww.fervian.ir:443?security=reality&encryption=none&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&headerType=none&fp=chrome&type=tcp&sni=tgju.org&sid=261c#filembad-171  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
 
-vless://cca722eb-3b14-40b3-992c-c83417640b6b@104.21.62.109:8443?encryption=none&security=tls&type=ws&headerType=none&path=%2Fvless-ws&host=cdn.mempunks.ir&sni=cdn.mempunks.ir&fp=chrome#filembad-392  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
+vless://23eb2e2b-2714-4a8b-be28-1eae5806eb31@afshin.daltoonserver.ir:330?security=reality&encryption=none&pbk=x8U_rnyU2FP0EmB7YJ7tbpJOT5JF1f0L6pPUbTnFljg&headerType=none&fp=chrome&spx=%2F061be059f743bc4&type=tcp&sni=updates.cdn-apple.com&sid=f4a7307502937fdc#filembad-188  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
 
-vless://d10ea503-b527-4b00-8636-bdf5d44845af@2.31.216.133:8080?flow=xtls-rprx-vision&encryption=none&security=tls&sni=direct.tkteam-shop.com&fp=chrome&type=tcp&headerType=none#canfingV2rayNG-399  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
+vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?mode=auto&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&path=%2FBetForward&security=tls&encryption=none&insecure=0&host=sos.zompen.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=sos.zompen.ir#canfingV2rayNG-212  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
 
-vless://f621895a-4944-4511-ac38-056842a706fc@uk.ketabkhan24.ir:4545?mode=auto&path=%2F13a3a37d5c&security=reality&encryption=none&pbk=lCZmgGgWOaJSXIyoeb2qmwpDnk_vTFwGoGmmbgUrhTs&fp=chrome&type=xhttp&sni=google-analytics.com&sid=3cdd4ffa012ca22f#filembad-450  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
+vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&alpn=h2%2Chttp%2F1.1%2Ch3&fp=chrome&type=xhttp&sni=sos.zompen.ir&mode=auto&path=%2FBetForward%2F%3F%40MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI%3Fed%3D2048&security=tls&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=sos.zompen.ir&allowInsecure=0#canfingV2rayNG-215  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
 
-vmess://eyJhZGQiOiI4Mi4xNTMuNjIuOCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6ImZpbGVtYmFkLTQ4NiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+vless://42dba291-b26e-4f9b-90ec-9d92f67f7a2b@nl.de-smart.rehan-iogsar.ir:2443?mode=auto&path=%2F&security=reality&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=mlkem768x25519plus.native.0rtt.aJ_DFwpdwrHRlNBWOzi1ZlXuEttBpm1LBpATfEMvtyI&extra=%7B%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2210%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=nF3z4aJfhgxDF1_O4S912pY8jF-lKJwZ_U82j0Yt8Sw&host=nl.de-smart.rehan-iogsar.ir&fp=chrome&type=xhttp&sni=play.google.com&sid=4d0e66a8#filembad-223  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
 
-vmess://eyJhZGQiOiI4NC4xNy40MS4yIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicG9ydCI6IjE4MDAwIiwicHMiOiJmaWxlbWJhZC00NzUiLCJzY3kiOiJhdXRvIiwic25pIjoiZG93bi1jZG4uZGluZ3RhbGsuY29tIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vless://43875cea-4940-4e9c-8362-b3858171968f@fi1.detectivegame.world:8010?mode=auto&path=%2Fxh&security=tls&alpn=h2&encryption=none&host=fi1.detectivegame.world&fp=chrome&type=xhttp&sni=fi1.detectivegame.world#filembad-226  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
 
-vmess://eyJhZGQiOiIxODYuMjQxLjE5MC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiZmlsZW1iYWQtNDkzIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
+vless://696811aa-dd70-00ff-83e8-fd1215cc62c0@cdn.vsida.ir:25565?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chatgpt.com&headerType=http&type=tcp#canfingV2rayNG-266  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
 
-vmess://eyJhZGQiOiIyMTYuMTIyLjE4Ni44IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJyYXciLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6ImZpbGVtYmFkLTQ5NyIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#canfingV2rayNG-147  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
 
-vmess://eyJhZGQiOiIzMS41OS43MC44IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6ImZpbGVtYmFkLTUxOSIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vmess://eyJhZGQiOiI1Ny4xMjkuMTMyLjIyMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiZ29vZ2xlLmNvbSIsImlkIjoiYTI1Y2JmMTEtMjkwOC00YTFiLWEzYTgtOWE1NzE3NzdkY2EzIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzLyIsInBvcnQiOiI4MCIsInBzIjoiZmlsZW1iYWQtNDc1Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiItLS0iLCJ2IjoiMiJ9
 
-vmess://eyJhZGQiOiJ3d3cuZ3B0Y2xvdWRhaS5jb20iLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZTcwYTViNzAtZjYzYy00NDUwLWFmOGItOTQ5OTBjZGY4MGMwIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoiZmlsZW1iYWQtNTI2Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9
+vmess://eyJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoidjJyYXlfY29uZmlnc19wb29sLTQ5NSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
 
-vmess://eyJhZGQiOiJpbnNwZWN0aW9ucy1hc3Npc3RzLXN1Y2Nlc3NmdWwtaGludHMudHJ5Y2xvdWRmbGFyZS5jb20iLCJhaWQiOiIwIiwiaG9zdCI6Imluc3BlY3Rpb25zLWFzc2lzdHMtc3VjY2Vzc2Z1bC1oaW50cy50cnljbG91ZGZsYXJlLmNvbSIsImlkIjoiMmE0ZDI0YmYtMzY3YS00OTUxLWJmZTYtNTBjN2EwYmRiNWVhIiwibmV0Ijoid3MiLCJwYXRoIjoiLzJhNGQyNGJmLTM2N2EtNDk1MS1iZmU2LTUwYzdhMGJkYjVlYS12bSIsInBvcnQiOiI0NDMiLCJwcyI6ImZpbGVtYmFkLTQ3OCIsInNjeSI6ImF1dG8iLCJzbmkiOiJpbnNwZWN0aW9ucy1hc3Npc3RzLXN1Y2Nlc3NmdWwtaGludHMudHJ5Y2xvdWRmbGFyZS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+vmess://eyJhZGQiOiIxNjIuMTU5LjEuMzMiLCJhaWQiOjAsImhvc3QiOiJwY3MtcmVmZXJlbmNlZC1jYW1lcmEtY29uY2VybnMudHJ5Y2xvdWRmbGFyZS5jb20iLCJpZCI6ImQ5YzVlYzZhLWE4ZDgtNDczMi04NDQ3LTU2ZmJkMmY5M2U5NiIsIm5ldCI6IndzIiwicGF0aCI6ImQ5YzVlYzZhLWE4ZDgtNDczMi04NDQ3LTU2ZmJkMmY5M2U5Ni12bSIsInBvcnQiOjgwODAsInBzIjoiZmlsZW1iYWQtNDU2Iiwic2N5IjoiYXV0byIsInRscyI6IiIsInYiOiIyIn0=
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpFQlI4OUdUWE92MGV5VlV4@168.63.59.158:443#filembad-27  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.61:8080#filembad-47  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
+
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.176.204.18:19999#canfingV2rayNG-94  🚀 Need a premium VPN config? Try 👉 @failvpn_bot
 
